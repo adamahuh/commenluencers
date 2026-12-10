@@ -1,0 +1,18 @@
+:root{
+  --bg:#0b0b0c;--panel:#141416;--line:#2a2a2e;--text:#f4f1ea;--dim:#8b8b93;--soft:#cfcbc2;
+  --acid:#d4ff2a;  /* score, fire, primary buttons */
+  --pink:#ff3d8b;  /* funniest, lol, live */
+  --display:Impact,Haettenschweiler,"Arial Narrow Bold","Franklin Gothic Heavy",sans-serif;
+  --body:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,Menlo,Consolas,monospace;
+  --tap:44px;--maxw:1120px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 var(--body);padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.tag{font:11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acid);color:#000;padding:10px 14px;z-index:20}
+.skip:focus{left:8px}

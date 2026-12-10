@@ -1,0 +1,6 @@
+# Only the site is deployed: index.html, css/, js/. Everything else stays in the repo.
+.claude
+supabase
+tests
+design
+*.md
